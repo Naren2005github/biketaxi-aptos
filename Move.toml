@@ -1,0 +1,15 @@
+[package]
+name = "aptos-workshop"
+version = "1.0.0"
+authors = []
+
+[addresses]
+Mymodule="0xd19ae47f4a0d5778cca7d1628b07c7fa3b5cb1f28558b1c2e04b6c2937718fe3"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
